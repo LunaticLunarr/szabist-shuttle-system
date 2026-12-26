@@ -1,0 +1,757 @@
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find my van | SZABIST Shuttle</title>
+  <link rel="icon" href="site/assets/van.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="site/css/style.css">
+</head>
+<body>
+
+  <!-- blue background pic -->
+  <img class="position-fixed top-0 start-0 w-100 h-100 z-n1" src="site/assets/background.webp" alt="">
+
+  <!-- navbar same on all pages -->
+  <header>
+     <nav class="navbar navbar-expand bg-gradient rounded-4 shadow">
+      <div class="container flex-wrap">
+        <a class="sitename d-flex align-items-center text-decoration-none" href="index.html">
+          <img id="logo" class="bg-white rounded-3" src="site/assets/szabist-logo.png" alt="SZABIST University">
+          <span id="dot" class="bg-warning rounded-circle"></span>
+        Shuttle
+      </a>
+      <ul class="navbar-nav flex-wrap align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="timing.html">Find my van</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html">Fees &amp; Rules</a></li>
+          <li class="nav-item"><a class="btn btn-warning bg-gradient rounded-pill ms-1" href="pass-request.html">Get a pass</a></li>
+   </ul>
+   </div>
+ </nav>
+</header>
+
+<main>
+
+<!-- heading-->
+<div class="topheading">
+      <div class="container">
+        <h1>Which van gets me to class?</h1>
+        <p class="greytext mb-0">Find your area below and jump to its route. Each route shows, for every class slot, when the van picks you up before that class and when it drops you home after it. Your pickup comes from your first class of the day, your drop-off from your last.</p>
+      </div>
+    </div>
+
+    <section class="pt-0">
+      <div class="container">
+        <!-- click area and it goes to that route -->
+        <div class="card bg-gradient rounded-4 shadow p-4 mb-5">
+          <h2>Find your area</h2>
+            <div>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R6">26th Street · R6</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R8">Abdullah Shah Ghazi · R8</a>
+           <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">Askari IV · R2</a>
+           <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Bahadurabad · R4</a>
+          <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">Baloch Colony · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R7">Baqai Hospital · R7</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R8">Bath Island · R8</a>
+           <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R8">Bilawal Chowrangi · R8</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R7">Board Office · R7</a>
+           <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R8">Boat Basin · R8</a>
+          <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Cantt Station · R5</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R3">Colony Gate · R3</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R6">DHA Phase IV · R6</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Dhoraji · R4</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R8">Do Talwar · R8</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R3">Drigh Road · R3</a>
+              <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R7">Five Star Chowrangi · R7</a>
+               <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">FTC Building · R2</a>
+              <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Garden · R5</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R6">Gizri · R6</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R7">Hyderi · R7</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R6">Ideal Bakery · R6</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Islamia College · R5</a>
+              <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Jheel Park · R4</a>
+              <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">Johar Chowrangi · R2</a>
+               <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">Johar Mor · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R3">Kala Pul · R3</a>
+        <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">Kamran Chowrangi · R2</a>
+        <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">Karsaz · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R7">KDA Chowrangi · R7</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Khalid Bin Walid Road · R4</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R6">Khayaban-e-Ittehad · R6</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Lucky Star · R5</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R3">Malir Cantt CP-5 · R3</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R3">Malir Halt · R3</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">Mausamiyat Chowrangi · R2</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">Mehran Hotel · R2</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Metropole · R5</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">Millennium Mall · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R2">Munawar Chowrangi · R2</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R7">Nazimabad No. 4 · R7</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">NIPA Chowrangi · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Noorani Kabab House · R4</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Numaish · R5</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">Nursery · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R3">PAF Chapter · R3</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R1">Safari Park · R1</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R8">Schon Circle · R8</a>
+            <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R6">Sea View · R6</a>
+      <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Shaheed-e-Millat Road · R4</a>
+      <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R5">Soldier Bazar · R5</a>
+        <a class="smallbox d-inline-block bg-gradient rounded-pill text-decoration-none mb-2" href="#R4">Tariq Road · R4</a>
+          </div>
+        </div>
+        <!-- route 1-->
+        <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R1">
+          <h2><span class="rcode color1 rounded-3">R1</span> Gulshan &amp; University Road</h2>
+          <p>
+        <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-101, SZB-102</span>
+        <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 3,500–21,000/mo</span>
+          </p>
+          <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+        <div class="table-responsive">
+          <table class="table table-hover align-middle">
+             <thead>
+              <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Safari Park<br><span class="greytext">Sir Syed University</span></td>
+                  <td class="text-nowrap"><strong>6:45 AM</strong><br><span class="greytext">home 11:45 AM</span></td>
+            <td class="text-nowrap"><strong>9:30 AM</strong><br><span class="greytext">home 2:30 PM</span></td>
+                   <td class="text-nowrap"><strong>12:15 PM</strong><br><span class="greytext">home 5:15 PM</span></td>
+                    <td class="text-nowrap"><strong>3:00 PM</strong><br><span class="greytext">home 8:00 PM</span></td>
+         <td class="text-nowrap"><strong>5:45 PM</strong><br><span class="greytext">home 10:45 PM</span></td>
+        </tr>
+         <tr>
+         <td>NIPA Chowrangi<br><span class="greytext">NIPA flyover</span></td>
+                  <td class="text-nowrap"><strong>6:53 AM</strong><br><span class="greytext">home 11:37 AM</span></td>
+                  <td class="text-nowrap"><strong>9:38 AM</strong><br><span class="greytext">home 2:22 PM</span></td>
+                  <td class="text-nowrap"><strong>12:23 PM</strong><br><span class="greytext">home 5:07 PM</span></td>
+               <td class="text-nowrap"><strong>3:08 PM</strong><br><span class="greytext">home 7:52 PM</span></td>
+               <td class="text-nowrap"><strong>5:53 PM</strong><br><span class="greytext">home 10:37 PM</span></td>
+                </tr>
+                <tr>
+               <td>Johar Mor<br><span class="greytext">Near Johar Complex</span></td>
+               <td class="text-nowrap"><strong>7:00 AM</strong><br><span class="greytext">home 11:30 AM</span></td>
+                <td class="text-nowrap"><strong>9:45 AM</strong><br><span class="greytext">home 2:15 PM</span></td>
+               <td class="text-nowrap"><strong>12:30 PM</strong><br><span class="greytext">home 5:00 PM</span></td>
+                  <td class="text-nowrap"><strong>3:15 PM</strong><br><span class="greytext">home 7:45 PM</span></td>
+                  <td class="text-nowrap"><strong>6:00 PM</strong><br><span class="greytext">home 10:30 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Millennium Mall<br><span class="greytext">Rashid Minhas Road</span></td>
+                  <td class="text-nowrap"><strong>7:07 AM</strong><br><span class="greytext">home 11:23 AM</span></td>
+            <td class="text-nowrap"><strong>9:52 AM</strong><br><span class="greytext">home 2:08 PM</span></td>
+           <td class="text-nowrap"><strong>12:37 PM</strong><br><span class="greytext">home 4:53 PM</span></td>
+                  <td class="text-nowrap"><strong>3:22 PM</strong><br><span class="greytext">home 7:38 PM</span></td>
+                   <td class="text-nowrap"><strong>6:07 PM</strong><br><span class="greytext">home 10:23 PM</span></td>
+                  </tr>
+                <tr>
+                  <td>Karsaz<br><span class="greytext">PAF Museum signal</span></td>
+                  <td class="text-nowrap"><strong>7:15 AM</strong><br><span class="greytext">home 11:15 AM</span></td>
+                  <td class="text-nowrap"><strong>10:00 AM</strong><br><span class="greytext">home 2:00 PM</span></td>
+                  <td class="text-nowrap"><strong>12:45 PM</strong><br><span class="greytext">home 4:45 PM</span></td>
+                <td class="text-nowrap"><strong>3:30 PM</strong><br><span class="greytext">home 7:30 PM</span></td>
+                 <td class="text-nowrap"><strong>6:15 PM</strong><br><span class="greytext">home 10:15 PM</span></td>
+               </tr>
+              <tr>
+                  <td>Nursery<br><span class="greytext">Shahrah-e-Faisal stop</span></td>
+                  <td class="text-nowrap"><strong>7:23 AM</strong><br><span class="greytext">home 11:07 AM</span></td>
+                 <td class="text-nowrap"><strong>10:08 AM</strong><br><span class="greytext">home 1:52 PM</span></td>
+                  <td class="text-nowrap"><strong>12:53 PM</strong><br><span class="greytext">home 4:37 PM</span></td>
+                  <td class="text-nowrap"><strong>3:38 PM</strong><br><span class="greytext">home 7:22 PM</span></td>
+                  <td class="text-nowrap"><strong>6:23 PM</strong><br><span class="greytext">home 10:07 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Baloch Colony<br><span class="greytext">Flyover</span></td>
+                  <td class="text-nowrap"><strong>7:30 AM</strong><br><span class="greytext">home 11:00 AM</span></td>
+                  <td class="text-nowrap"><strong>10:15 AM</strong><br><span class="greytext">home 1:45 PM</span></td>
+                  <td class="text-nowrap"><strong>1:00 PM</strong><br><span class="greytext">home 4:30 PM</span></td>
+                  <td class="text-nowrap"><strong>3:45 PM</strong><br><span class="greytext">home 7:15 PM</span></td>
+                  <td class="text-nowrap"><strong>6:30 PM</strong><br><span class="greytext">home 10:00 PM</span></td>
+                </tr>
+                <tr>
+                  <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                  <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+                  <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+                  <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+                  <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+                  <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R1 →</a></p>
+        </div>
+
+        <!-- route 2 -->
+        <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R2">
+          <h2><span class="rcode color2 rounded-3">R2</span> Gulistan-e-Jauhar</h2>
+            <p>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-201</span>
+              <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 3,700–22,000/mo</span>
+            </p>
+            <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+          <div class="table-responsive">
+            <table class="table table-hover align-middle">
+              <thead>
+                <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                   <td>Mausamiyat Chowrangi<br><span class="greytext">KU Sheikh Zayed gate</span></td>
+                   <td class="text-nowrap"><strong>6:40 AM</strong><br><span class="greytext">home 11:50 AM</span></td>
+                  <td class="text-nowrap"><strong>9:25 AM</strong><br><span class="greytext">home 2:35 PM</span></td>
+                   <td class="text-nowrap"><strong>12:10 PM</strong><br><span class="greytext">home 5:20 PM</span></td>
+                  <td class="text-nowrap"><strong>2:55 PM</strong><br><span class="greytext">home 8:05 PM</span></td>
+                  <td class="text-nowrap"><strong>5:40 PM</strong><br><span class="greytext">home 10:50 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Johar Chowrangi<br><span class="greytext">Main signal</span></td>
+                  <td class="text-nowrap"><strong>6:47 AM</strong><br><span class="greytext">home 11:43 AM</span></td>
+                  <td class="text-nowrap"><strong>9:32 AM</strong><br><span class="greytext">home 2:28 PM</span></td>
+                  <td class="text-nowrap"><strong>12:17 PM</strong><br><span class="greytext">home 5:13 PM</span></td>
+                 <td class="text-nowrap"><strong>3:02 PM</strong><br><span class="greytext">home 7:58 PM</span></td>
+                 <td class="text-nowrap"><strong>5:47 PM</strong><br><span class="greytext">home 10:43 PM</span></td>
+          </tr>
+          <tr>
+               <td>Kamran Chowrangi<br><span class="greytext">Near Chase Up</span></td>
+              <td class="text-nowrap"><strong>6:55 AM</strong><br><span class="greytext">home 11:35 AM</span></td>
+                <td class="text-nowrap"><strong>9:40 AM</strong><br><span class="greytext">home 2:20 PM</span></td>
+               <td class="text-nowrap"><strong>12:25 PM</strong><br><span class="greytext">home 5:05 PM</span></td>
+                    <td class="text-nowrap"><strong>3:10 PM</strong><br><span class="greytext">home 7:50 PM</span></td>
+                   <td class="text-nowrap"><strong>5:55 PM</strong><br><span class="greytext">home 10:35 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Munawar Chowrangi<br><span class="greytext">Block 13</span></td>
+                  <td class="text-nowrap"><strong>7:03 AM</strong><br><span class="greytext">home 11:27 AM</span></td>
+               <td class="text-nowrap"><strong>9:48 AM</strong><br><span class="greytext">home 2:12 PM</span></td>
+                  <td class="text-nowrap"><strong>12:33 PM</strong><br><span class="greytext">home 4:57 PM</span></td>
+                  <td class="text-nowrap"><strong>3:18 PM</strong><br><span class="greytext">home 7:42 PM</span></td>
+                  <td class="text-nowrap"><strong>6:03 PM</strong><br><span class="greytext">home 10:27 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Askari IV<br><span class="greytext">Petrol pump</span></td>
+                  <td class="text-nowrap"><strong>7:10 AM</strong><br><span class="greytext">home 11:20 AM</span></td>
+                  <td class="text-nowrap"><strong>9:55 AM</strong><br><span class="greytext">home 2:05 PM</span></td>
+                   <td class="text-nowrap"><strong>12:40 PM</strong><br><span class="greytext">home 4:50 PM</span></td>
+                   <td class="text-nowrap"><strong>3:25 PM</strong><br><span class="greytext">home 7:35 PM</span></td>
+                  <td class="text-nowrap"><strong>6:10 PM</strong><br><span class="greytext">home 10:20 PM</span></td>
+              </tr>
+        <tr>
+          <td>FTC Building<br><span class="greytext">Shahrah-e-Faisal</span></td>
+           <td class="text-nowrap"><strong>7:17 AM</strong><br><span class="greytext">home 11:13 AM</span></td>
+                  <td class="text-nowrap"><strong>10:02 AM</strong><br><span class="greytext">home 1:58 PM</span></td>
+                   <td class="text-nowrap"><strong>12:47 PM</strong><br><span class="greytext">home 4:43 PM</span></td>
+                   <td class="text-nowrap"><strong>3:32 PM</strong><br><span class="greytext">home 7:28 PM</span></td>
+                  <td class="text-nowrap"><strong>6:17 PM</strong><br><span class="greytext">home 10:13 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Mehran Hotel<br><span class="greytext">Main gate</span></td>
+                  <td class="text-nowrap"><strong>7:25 AM</strong><br><span class="greytext">home 11:05 AM</span></td>
+                  <td class="text-nowrap"><strong>10:10 AM</strong><br><span class="greytext">home 1:50 PM</span></td>
+                  <td class="text-nowrap"><strong>12:55 PM</strong><br><span class="greytext">home 4:35 PM</span></td>
+                  <td class="text-nowrap"><strong>3:40 PM</strong><br><span class="greytext">home 7:20 PM</span></td>
+                  <td class="text-nowrap"><strong>6:25 PM</strong><br><span class="greytext">home 10:05 PM</span></td>
+                </tr>
+                <tr>
+                  <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                  <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+           <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+              <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+              <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+              <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+           </tr>
+               </tbody>
+         </table>
+       </div>
+         <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R2 →</a></p>
+        </div>
+
+  <!-- route 3 -->
+  <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R3">
+          <h2><span class="rcode color3 rounded-3">R3</span> Malir &amp; Shah Faisal</h2>
+          <p>
+       <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-301</span>
+      <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 3,800–23,000/mo</span>
+    </p>
+          <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+  <div class="table-responsive">
+    <table class="table table-hover align-middle">
+      <thead>
+        <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Malir Cantt CP-5<br><span class="greytext">Checkpost 5</span></td>
+                  <td class="text-nowrap"><strong>6:35 AM</strong><br><span class="greytext">home 11:55 AM</span></td>
+                <td class="text-nowrap"><strong>9:20 AM</strong><br><span class="greytext">home 2:40 PM</span></td>
+               <td class="text-nowrap"><strong>12:05 PM</strong><br><span class="greytext">home 5:25 PM</span></td>
+              <td class="text-nowrap"><strong>2:50 PM</strong><br><span class="greytext">home 8:10 PM</span></td>
+               <td class="text-nowrap"><strong>5:35 PM</strong><br><span class="greytext">home 10:55 PM</span></td>
+                </tr>
+            <tr>
+                  <td>Malir Halt<br><span class="greytext">Railway crossing</span></td>
+                  <td class="text-nowrap"><strong>6:45 AM</strong><br><span class="greytext">home 11:45 AM</span></td>
+               <td class="text-nowrap"><strong>9:30 AM</strong><br><span class="greytext">home 2:30 PM</span></td>
+               <td class="text-nowrap"><strong>12:15 PM</strong><br><span class="greytext">home 5:15 PM</span></td>
+                <td class="text-nowrap"><strong>3:00 PM</strong><br><span class="greytext">home 8:00 PM</span></td>
+              <td class="text-nowrap"><strong>5:45 PM</strong><br><span class="greytext">home 10:45 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Colony Gate<br><span class="greytext">Shah Faisal Colony</span></td>
+            <td class="text-nowrap"><strong>6:55 AM</strong><br><span class="greytext">home 11:35 AM</span></td>
+            <td class="text-nowrap"><strong>9:40 AM</strong><br><span class="greytext">home 2:20 PM</span></td>
+            <td class="text-nowrap"><strong>12:25 PM</strong><br><span class="greytext">home 5:05 PM</span></td>
+             <td class="text-nowrap"><strong>3:10 PM</strong><br><span class="greytext">home 7:50 PM</span></td>
+                  <td class="text-nowrap"><strong>5:55 PM</strong><br><span class="greytext">home 10:35 PM</span></td>
+                </tr>
+                <tr>
+                <td>Drigh Road<br><span class="greytext">Near station</span></td>
+                <td class="text-nowrap"><strong>7:05 AM</strong><br><span class="greytext">home 11:25 AM</span></td>
+                <td class="text-nowrap"><strong>9:50 AM</strong><br><span class="greytext">home 2:10 PM</span></td>
+                  <td class="text-nowrap"><strong>12:35 PM</strong><br><span class="greytext">home 4:55 PM</span></td>
+                  <td class="text-nowrap"><strong>3:20 PM</strong><br><span class="greytext">home 7:40 PM</span></td>
+                  <td class="text-nowrap"><strong>6:05 PM</strong><br><span class="greytext">home 10:25 PM</span></td>
+                </tr>
+               <tr>
+                 <td>PAF Chapter<br><span class="greytext">Baloch Colony</span></td>
+                <td class="text-nowrap"><strong>7:15 AM</strong><br><span class="greytext">home 11:15 AM</span></td>
+                  <td class="text-nowrap"><strong>10:00 AM</strong><br><span class="greytext">home 2:00 PM</span></td>
+               <td class="text-nowrap"><strong>12:45 PM</strong><br><span class="greytext">home 4:45 PM</span></td>
+                <td class="text-nowrap"><strong>3:30 PM</strong><br><span class="greytext">home 7:30 PM</span></td>
+               <td class="text-nowrap"><strong>6:15 PM</strong><br><span class="greytext">home 10:15 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Kala Pul<br><span class="greytext">Darul Sehat side</span></td>
+                  <td class="text-nowrap"><strong>7:25 AM</strong><br><span class="greytext">home 11:05 AM</span></td>
+                  <td class="text-nowrap"><strong>10:10 AM</strong><br><span class="greytext">home 1:50 PM</span></td>
+                  <td class="text-nowrap"><strong>12:55 PM</strong><br><span class="greytext">home 4:35 PM</span></td>
+                  <td class="text-nowrap"><strong>3:40 PM</strong><br><span class="greytext">home 7:20 PM</span></td>
+                  <td class="text-nowrap"><strong>6:25 PM</strong><br><span class="greytext">home 10:05 PM</span></td>
+                </tr>
+                <tr>
+                  <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                  <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+                  <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+          <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+           <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+                  <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+                </tr>
+              </tbody>
+           </table>
+         </div>
+          <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R3 →</a></p>
+  </div>
+   <!-- route 4 -->
+ <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R4">
+          <h2><span class="rcode color4 rounded-3">R4</span> PECHS &amp; Tariq Road</h2>
+          <p>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-401</span>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 3,000–18,000/mo</span>
+         </p>
+        <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+          <div class="table-responsive">
+          <table class="table table-hover align-middle">
+           <thead>
+                <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Bahadurabad<br><span class="greytext">Char Minar Chowrangi</span></td>
+                  <td class="text-nowrap"><strong>7:00 AM</strong><br><span class="greytext">home 11:30 AM</span></td>
+                  <td class="text-nowrap"><strong>9:45 AM</strong><br><span class="greytext">home 2:15 PM</span></td>
+                  <td class="text-nowrap"><strong>12:30 PM</strong><br><span class="greytext">home 5:00 PM</span></td>
+                  <td class="text-nowrap"><strong>3:15 PM</strong><br><span class="greytext">home 7:45 PM</span></td>
+                  <td class="text-nowrap"><strong>6:00 PM</strong><br><span class="greytext">home 10:30 PM</span></td>
+                </tr>
+                <tr>
+              <td>Dhoraji<br><span class="greytext">Dhoraji Colony</span></td>
+              <td class="text-nowrap"><strong>7:05 AM</strong><br><span class="greytext">home 11:25 AM</span></td>
+              <td class="text-nowrap"><strong>9:50 AM</strong><br><span class="greytext">home 2:10 PM</span></td>
+              <td class="text-nowrap"><strong>12:35 PM</strong><br><span class="greytext">home 4:55 PM</span></td>
+                  <td class="text-nowrap"><strong>3:20 PM</strong><br><span class="greytext">home 7:40 PM</span></td>
+                  <td class="text-nowrap"><strong>6:05 PM</strong><br><span class="greytext">home 10:25 PM</span></td>
+                </tr>
+           <tr>
+            <td>Jheel Park<br><span class="greytext">Main gate</span></td>
+                  <td class="text-nowrap"><strong>7:11 AM</strong><br><span class="greytext">home 11:19 AM</span></td>
+                  <td class="text-nowrap"><strong>9:56 AM</strong><br><span class="greytext">home 2:04 PM</span></td>
+                  <td class="text-nowrap"><strong>12:41 PM</strong><br><span class="greytext">home 4:49 PM</span></td>
+                  <td class="text-nowrap"><strong>3:26 PM</strong><br><span class="greytext">home 7:34 PM</span></td>
+                 <td class="text-nowrap"><strong>6:11 PM</strong><br><span class="greytext">home 10:19 PM</span></td>
+               </tr>
+         <tr>
+          <td>Tariq Road<br><span class="greytext">Near Dolmen Mall</span></td>
+          <td class="text-nowrap"><strong>7:17 AM</strong><br><span class="greytext">home 11:13 AM</span></td>
+               <td class="text-nowrap"><strong>10:02 AM</strong><br><span class="greytext">home 1:58 PM</span></td>
+               <td class="text-nowrap"><strong>12:47 PM</strong><br><span class="greytext">home 4:43 PM</span></td>
+                  <td class="text-nowrap"><strong>3:32 PM</strong><br><span class="greytext">home 7:28 PM</span></td>
+                  <td class="text-nowrap"><strong>6:17 PM</strong><br><span class="greytext">home 10:13 PM</span></td>
+                </tr>
+               <tr>
+                <td>Noorani Kabab House<br><span class="greytext">Sindhi Muslim Society</span></td>
+                 <td class="text-nowrap"><strong>7:22 AM</strong><br><span class="greytext">home 11:08 AM</span></td>
+                 <td class="text-nowrap"><strong>10:07 AM</strong><br><span class="greytext">home 1:53 PM</span></td>
+                  <td class="text-nowrap"><strong>12:52 PM</strong><br><span class="greytext">home 4:38 PM</span></td>
+                  <td class="text-nowrap"><strong>3:37 PM</strong><br><span class="greytext">home 7:23 PM</span></td>
+                  <td class="text-nowrap"><strong>6:22 PM</strong><br><span class="greytext">home 10:08 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Shaheed-e-Millat Road<br><span class="greytext">Khudadad Chowrangi</span></td>
+                  <td class="text-nowrap"><strong>7:27 AM</strong><br><span class="greytext">home 11:03 AM</span></td>
+                  <td class="text-nowrap"><strong>10:12 AM</strong><br><span class="greytext">home 1:48 PM</span></td>
+             <td class="text-nowrap"><strong>12:57 PM</strong><br><span class="greytext">home 4:33 PM</span></td>
+             <td class="text-nowrap"><strong>3:42 PM</strong><br><span class="greytext">home 7:18 PM</span></td>
+             <td class="text-nowrap"><strong>6:27 PM</strong><br><span class="greytext">home 10:03 PM</span></td>
+           </tr>
+                <tr>
+                  <td>Khalid Bin Walid Road<br><span class="greytext">PECHS Block 2</span></td>
+                   <td class="text-nowrap"><strong>7:33 AM</strong><br><span class="greytext">home 10:57 AM</span></td>
+                   <td class="text-nowrap"><strong>10:18 AM</strong><br><span class="greytext">home 1:42 PM</span></td>
+                   <td class="text-nowrap"><strong>1:03 PM</strong><br><span class="greytext">home 4:27 PM</span></td>
+                  <td class="text-nowrap"><strong>3:48 PM</strong><br><span class="greytext">home 7:12 PM</span></td>
+               <td class="text-nowrap"><strong>6:33 PM</strong><br><span class="greytext">home 9:57 PM</span></td>
+              </tr>
+              <tr>
+                  <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+               <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+               <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+               <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+                  <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+         </tr>
+       </tbody>
+    </table>
+          </div>
+          <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R4 →</a></p>
+        </div>
+
+        <!--route 5 -->
+        <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R5">
+       <h2><span class="rcode color5 rounded-3">R5</span> Saddar &amp; Garden</h2>
+       <p>
+        <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-501</span>
+       <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 2,800–17,000/mo</span>
+     </p>
+      <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+      <div class="table-responsive">
+            <table class="table table-hover align-middle">
+              <thead>
+                <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+              </thead>
+                <tbody>
+                  <tr>
+                    <td>Islamia College<br><span class="greytext">Jail Road</span></td>
+                    <td class="text-nowrap"><strong>7:05 AM</strong><br><span class="greytext">home 11:25 AM</span></td>
+                  <td class="text-nowrap"><strong>9:50 AM</strong><br><span class="greytext">home 2:10 PM</span></td>
+                  <td class="text-nowrap"><strong>12:35 PM</strong><br><span class="greytext">home 4:55 PM</span></td>
+                  <td class="text-nowrap"><strong>3:20 PM</strong><br><span class="greytext">home 7:40 PM</span></td>
+                  <td class="text-nowrap"><strong>6:05 PM</strong><br><span class="greytext">home 10:25 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Numaish<br><span class="greytext">Quaid's Mazar side</span></td>
+          <td class="text-nowrap"><strong>7:10 AM</strong><br><span class="greytext">home 11:20 AM</span></td>
+         <td class="text-nowrap"><strong>9:55 AM</strong><br><span class="greytext">home 2:05 PM</span></td>
+                  <td class="text-nowrap"><strong>12:40 PM</strong><br><span class="greytext">home 4:50 PM</span></td>
+                  <td class="text-nowrap"><strong>3:25 PM</strong><br><span class="greytext">home 7:35 PM</span></td>
+                  <td class="text-nowrap"><strong>6:10 PM</strong><br><span class="greytext">home 10:20 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Soldier Bazar<br><span class="greytext">Main road</span></td>
+                  <td class="text-nowrap"><strong>7:15 AM</strong><br><span class="greytext">home 11:15 AM</span></td>
+                  <td class="text-nowrap"><strong>10:00 AM</strong><br><span class="greytext">home 2:00 PM</span></td>
+                   <td class="text-nowrap"><strong>12:45 PM</strong><br><span class="greytext">home 4:45 PM</span></td>
+                    <td class="text-nowrap"><strong>3:30 PM</strong><br><span class="greytext">home 7:30 PM</span></td>
+                  <td class="text-nowrap"><strong>6:15 PM</strong><br><span class="greytext">home 10:15 PM</span></td>
+                 </tr>
+              <tr>
+                  <td>Garden<br><span class="greytext">Garden Jamatkhana</span></td>
+              <td class="text-nowrap"><strong>7:20 AM</strong><br><span class="greytext">home 11:10 AM</span></td>
+             <td class="text-nowrap"><strong>10:05 AM</strong><br><span class="greytext">home 1:55 PM</span></td>
+              <td class="text-nowrap"><strong>12:50 PM</strong><br><span class="greytext">home 4:40 PM</span></td>
+              <td class="text-nowrap"><strong>3:35 PM</strong><br><span class="greytext">home 7:25 PM</span></td>
+                   <td class="text-nowrap"><strong>6:20 PM</strong><br><span class="greytext">home 10:10 PM</span></td>
+                   </tr>
+                   <tr>
+                     <td>Lucky Star<br><span class="greytext">Saddar</span></td>
+                  <td class="text-nowrap"><strong>7:25 AM</strong><br><span class="greytext">home 11:05 AM</span></td>
+                  <td class="text-nowrap"><strong>10:10 AM</strong><br><span class="greytext">home 1:50 PM</span></td>
+                  <td class="text-nowrap"><strong>12:55 PM</strong><br><span class="greytext">home 4:35 PM</span></td>
+                  <td class="text-nowrap"><strong>3:40 PM</strong><br><span class="greytext">home 7:20 PM</span></td>
+                  <td class="text-nowrap"><strong>6:25 PM</strong><br><span class="greytext">home 10:05 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Cantt Station<br><span class="greytext">Main entrance</span></td>
+                  <td class="text-nowrap"><strong>7:30 AM</strong><br><span class="greytext">home 11:00 AM</span></td>
+                  <td class="text-nowrap"><strong>10:15 AM</strong><br><span class="greytext">home 1:45 PM</span></td>
+                  <td class="text-nowrap"><strong>1:00 PM</strong><br><span class="greytext">home 4:30 PM</span></td>
+                  <td class="text-nowrap"><strong>3:45 PM</strong><br><span class="greytext">home 7:15 PM</span></td>
+                  <td class="text-nowrap"><strong>6:30 PM</strong><br><span class="greytext">home 10:00 PM</span></td>
+        </tr>
+                <tr>
+                  <td>Metropole<br><span class="greytext">Clifton Bridge</span></td>
+                 <td class="text-nowrap"><strong>7:35 AM</strong><br><span class="greytext">home 10:55 AM</span></td>
+                  <td class="text-nowrap"><strong>10:20 AM</strong><br><span class="greytext">home 1:40 PM</span></td>
+                 <td class="text-nowrap"><strong>1:05 PM</strong><br><span class="greytext">home 4:25 PM</span></td>
+                  <td class="text-nowrap"><strong>3:50 PM</strong><br><span class="greytext">home 7:10 PM</span></td>
+                  <td class="text-nowrap"><strong>6:35 PM</strong><br><span class="greytext">home 9:55 PM</span></td>
+            </tr>
+            <tr>
+             <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+              <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+                  <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+                  <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+                  <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+         <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+        </tr>
+      </tbody>
+             </table>
+           </div>
+           <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R5 →</a></p>
+        </div>
+
+        <!-- route 6-->
+        <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R6">
+          <h2><span class="rcode color6 rounded-3">R6</span> DHA</h2>
+          <p>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-601</span>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 2,700–16,000/mo</span>
+      </p>
+          <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+          <div class="table-responsive">
+            <table class="table table-hover align-middle">
+               <thead>
+                <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                  <td>Sea View<br><span class="greytext">DHA Phase VIII</span></td>
+                  <td class="text-nowrap"><strong>7:10 AM</strong><br><span class="greytext">home 11:20 AM</span></td>
+                  <td class="text-nowrap"><strong>9:55 AM</strong><br><span class="greytext">home 2:05 PM</span></td>
+                  <td class="text-nowrap"><strong>12:40 PM</strong><br><span class="greytext">home 4:50 PM</span></td>
+                <td class="text-nowrap"><strong>3:25 PM</strong><br><span class="greytext">home 7:35 PM</span></td>
+                  <td class="text-nowrap"><strong>6:10 PM</strong><br><span class="greytext">home 10:20 PM</span></td>
+                </tr>
+                <tr>
+                  <td>26th Street<br><span class="greytext">KFC Phase 6</span></td>
+                  <td class="text-nowrap"><strong>7:15 AM</strong><br><span class="greytext">home 11:15 AM</span></td>
+                  <td class="text-nowrap"><strong>10:00 AM</strong><br><span class="greytext">home 2:00 PM</span></td>
+                  <td class="text-nowrap"><strong>12:45 PM</strong><br><span class="greytext">home 4:45 PM</span></td>
+                <td class="text-nowrap"><strong>3:30 PM</strong><br><span class="greytext">home 7:30 PM</span></td>
+                  <td class="text-nowrap"><strong>6:15 PM</strong><br><span class="greytext">home 10:15 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Khayaban-e-Ittehad<br><span class="greytext">Near Rahat Bakery</span></td>
+                  <td class="text-nowrap"><strong>7:20 AM</strong><br><span class="greytext">home 11:10 AM</span></td>
+                  <td class="text-nowrap"><strong>10:05 AM</strong><br><span class="greytext">home 1:55 PM</span></td>
+                  <td class="text-nowrap"><strong>12:50 PM</strong><br><span class="greytext">home 4:40 PM</span></td>
+                  <td class="text-nowrap"><strong>3:35 PM</strong><br><span class="greytext">home 7:25 PM</span></td>
+           <td class="text-nowrap"><strong>6:20 PM</strong><br><span class="greytext">home 10:10 PM</span></td>
+          </tr>
+           <tr>
+            <td>Ideal Bakery<br><span class="greytext">DHA Phase II Ext</span></td>
+                  <td class="text-nowrap"><strong>7:25 AM</strong><br><span class="greytext">home 11:05 AM</span></td>
+                  <td class="text-nowrap"><strong>10:10 AM</strong><br><span class="greytext">home 1:50 PM</span></td>
+                  <td class="text-nowrap"><strong>12:55 PM</strong><br><span class="greytext">home 4:35 PM</span></td>
+                <td class="text-nowrap"><strong>3:40 PM</strong><br><span class="greytext">home 7:20 PM</span></td>
+                  <td class="text-nowrap"><strong>6:25 PM</strong><br><span class="greytext">home 10:05 PM</span></td>
+                </tr>
+                <tr>
+                  <td>DHA Phase IV<br><span class="greytext">Defence Library</span></td>
+                  <td class="text-nowrap"><strong>7:30 AM</strong><br><span class="greytext">home 11:00 AM</span></td>
+                  <td class="text-nowrap"><strong>10:15 AM</strong><br><span class="greytext">home 1:45 PM</span></td>
+                <td class="text-nowrap"><strong>1:00 PM</strong><br><span class="greytext">home 4:30 PM</span></td>
+                <td class="text-nowrap"><strong>3:45 PM</strong><br><span class="greytext">home 7:15 PM</span></td>
+                <td class="text-nowrap"><strong>6:30 PM</strong><br><span class="greytext">home 10:00 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Gizri<br><span class="greytext">Gizri Boulevard</span></td>
+                <td class="text-nowrap"><strong>7:35 AM</strong><br><span class="greytext">home 10:55 AM</span></td>
+             <td class="text-nowrap"><strong>10:20 AM</strong><br><span class="greytext">home 1:40 PM</span></td>
+           <td class="text-nowrap"><strong>1:05 PM</strong><br><span class="greytext">home 4:25 PM</span></td>
+            <td class="text-nowrap"><strong>3:50 PM</strong><br><span class="greytext">home 7:10 PM</span></td>
+                  <td class="text-nowrap"><strong>6:35 PM</strong><br><span class="greytext">home 9:55 PM</span></td>
+                </tr>
+                <tr>
+                  <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                 <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+                <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+                 <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+                 <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+                  <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+                </tr>
+              </tbody>
+           </table>
+         </div>
+         <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R6 →</a></p>
+      </div>
+
+        <!--route 7 -->
+       <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R7">
+         <h2><span class="rcode color7 rounded-3">R7</span> North Nazimabad</h2>
+          <p>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-701</span>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 3,800–23,000/mo</span>
+          </p>
+          <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle">
+                 <thead>
+                 <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>KDA Chowrangi<br><span class="greytext">Block L</span></td>
+                  <td class="text-nowrap"><strong>6:35 AM</strong><br><span class="greytext">home 11:55 AM</span></td>
+                  <td class="text-nowrap"><strong>9:20 AM</strong><br><span class="greytext">home 2:40 PM</span></td>
+                  <td class="text-nowrap"><strong>12:05 PM</strong><br><span class="greytext">home 5:25 PM</span></td>
+                  <td class="text-nowrap"><strong>2:50 PM</strong><br><span class="greytext">home 8:10 PM</span></td>
+                  <td class="text-nowrap"><strong>5:35 PM</strong><br><span class="greytext">home 10:55 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Five Star Chowrangi<br><span class="greytext">Near Imtiaz</span></td>
+                  <td class="text-nowrap"><strong>6:44 AM</strong><br><span class="greytext">home 11:46 AM</span></td>
+                  <td class="text-nowrap"><strong>9:29 AM</strong><br><span class="greytext">home 2:31 PM</span></td>
+                  <td class="text-nowrap"><strong>12:14 PM</strong><br><span class="greytext">home 5:16 PM</span></td>
+                   <td class="text-nowrap"><strong>2:59 PM</strong><br><span class="greytext">home 8:01 PM</span></td>
+                   <td class="text-nowrap"><strong>5:44 PM</strong><br><span class="greytext">home 10:46 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Hyderi<br><span class="greytext">Main market signal</span></td>
+                  <td class="text-nowrap"><strong>6:53 AM</strong><br><span class="greytext">home 11:37 AM</span></td>
+                  <td class="text-nowrap"><strong>9:38 AM</strong><br><span class="greytext">home 2:22 PM</span></td>
+                  <td class="text-nowrap"><strong>12:23 PM</strong><br><span class="greytext">home 5:07 PM</span></td>
+            <td class="text-nowrap"><strong>3:08 PM</strong><br><span class="greytext">home 7:52 PM</span></td>
+                  <td class="text-nowrap"><strong>5:53 PM</strong><br><span class="greytext">home 10:37 PM</span></td>
+                </tr>
+              <tr>
+                 <td>Board Office<br><span class="greytext">Matric Board gate</span></td>
+                  <td class="text-nowrap"><strong>7:02 AM</strong><br><span class="greytext">home 11:28 AM</span></td>
+                  <td class="text-nowrap"><strong>9:47 AM</strong><br><span class="greytext">home 2:13 PM</span></td>
+                  <td class="text-nowrap"><strong>12:32 PM</strong><br><span class="greytext">home 4:58 PM</span></td>
+                  <td class="text-nowrap"><strong>3:17 PM</strong><br><span class="greytext">home 7:43 PM</span></td>
+                  <td class="text-nowrap"><strong>6:02 PM</strong><br><span class="greytext">home 10:28 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Nazimabad No. 4<br><span class="greytext">Main road</span></td>
+                  <td class="text-nowrap"><strong>7:11 AM</strong><br><span class="greytext">home 11:19 AM</span></td>
+                  <td class="text-nowrap"><strong>9:56 AM</strong><br><span class="greytext">home 2:04 PM</span></td>
+                  <td class="text-nowrap"><strong>12:41 PM</strong><br><span class="greytext">home 4:49 PM</span></td>
+                  <td class="text-nowrap"><strong>3:26 PM</strong><br><span class="greytext">home 7:34 PM</span></td>
+                  <td class="text-nowrap"><strong>6:11 PM</strong><br><span class="greytext">home 10:19 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Baqai Hospital<br><span class="greytext">Nazimabad No. 3</span></td>
+                  <td class="text-nowrap"><strong>7:20 AM</strong><br><span class="greytext">home 11:10 AM</span></td>
+                  <td class="text-nowrap"><strong>10:05 AM</strong><br><span class="greytext">home 1:55 PM</span></td>
+                 <td class="text-nowrap"><strong>12:50 PM</strong><br><span class="greytext">home 4:40 PM</span></td>
+                  <td class="text-nowrap"><strong>3:35 PM</strong><br><span class="greytext">home 7:25 PM</span></td>
+                <td class="text-nowrap"><strong>6:20 PM</strong><br><span class="greytext">home 10:10 PM</span></td>
+              </tr>
+                <tr>
+                <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+                  <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+          <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+           <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+         <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+        </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R7 →</a></p>
+        </div>
+
+     <!-- route 8 -->
+    <div class="card bg-gradient rounded-4 shadow p-3 p-md-4 mb-4" id="R8">
+        <h2><span class="rcode color8 rounded-3">R8</span> Clifton Loop</h2>
+       <p>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Van SZB-801</span>
+            <span class="smallbox d-inline-block bg-gradient rounded-pill">Rs 2,300–14,000/mo</span>
+         </p>
+         <p class="greytext mb-2">Each cell: pickup before that class, and home = drop-off after it ends.</p>
+          <div class="table-responsive">
+           <table class="table table-hover align-middle">
+              <thead>
+              <tr><th>Pickup point</th><th class="text-nowrap">8:00 class</th><th class="text-nowrap">10:45 class</th><th class="text-nowrap">1:30 class</th><th class="text-nowrap">4:15 class</th><th class="text-nowrap">7:00 class</th></tr>
+            </thead>
+              <tbody>
+                <tr>
+                  <td>Bath Island<br><span class="greytext">Main road</span></td>
+                  <td class="text-nowrap"><strong>7:20 AM</strong><br><span class="greytext">home 11:10 AM</span></td>
+             <td class="text-nowrap"><strong>10:05 AM</strong><br><span class="greytext">home 1:55 PM</span></td>
+                  <td class="text-nowrap"><strong>12:50 PM</strong><br><span class="greytext">home 4:40 PM</span></td>
+                  <td class="text-nowrap"><strong>3:35 PM</strong><br><span class="greytext">home 7:25 PM</span></td>
+                  <td class="text-nowrap"><strong>6:20 PM</strong><br><span class="greytext">home 10:10 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Boat Basin<br><span class="greytext">Food street</span></td>
+                  <td class="text-nowrap"><strong>7:24 AM</strong><br><span class="greytext">home 11:06 AM</span></td>
+                  <td class="text-nowrap"><strong>10:09 AM</strong><br><span class="greytext">home 1:51 PM</span></td>
+                <td class="text-nowrap"><strong>12:54 PM</strong><br><span class="greytext">home 4:36 PM</span></td>
+               <td class="text-nowrap"><strong>3:39 PM</strong><br><span class="greytext">home 7:21 PM</span></td>
+          <td class="text-nowrap"><strong>6:24 PM</strong><br><span class="greytext">home 10:06 PM</span></td>
+               </tr>
+               <tr>
+                  <td>Schon Circle<br><span class="greytext">Clifton Block 9</span></td>
+                  <td class="text-nowrap"><strong>7:28 AM</strong><br><span class="greytext">home 11:02 AM</span></td>
+                 <td class="text-nowrap"><strong>10:13 AM</strong><br><span class="greytext">home 1:47 PM</span></td>
+                 <td class="text-nowrap"><strong>12:58 PM</strong><br><span class="greytext">home 4:32 PM</span></td>
+                  <td class="text-nowrap"><strong>3:43 PM</strong><br><span class="greytext">home 7:17 PM</span></td>
+                  <td class="text-nowrap"><strong>6:28 PM</strong><br><span class="greytext">home 10:02 PM</span></td>
+                </tr>
+                <tr>
+              <td>Abdullah Shah Ghazi<br><span class="greytext">Shrine stop</span></td>
+               <td class="text-nowrap"><strong>7:32 AM</strong><br><span class="greytext">home 10:58 AM</span></td>
+             <td class="text-nowrap"><strong>10:17 AM</strong><br><span class="greytext">home 1:43 PM</span></td>
+                  <td class="text-nowrap"><strong>1:02 PM</strong><br><span class="greytext">home 4:28 PM</span></td>
+                  <td class="text-nowrap"><strong>3:47 PM</strong><br><span class="greytext">home 7:13 PM</span></td>
+               <td class="text-nowrap"><strong>6:32 PM</strong><br><span class="greytext">home 9:58 PM</span></td>
+            </tr>
+                <tr>
+                  <td>Bilawal Chowrangi<br><span class="greytext">Main signal</span></td>
+                  <td class="text-nowrap"><strong>7:36 AM</strong><br><span class="greytext">home 10:54 AM</span></td>
+                  <td class="text-nowrap"><strong>10:21 AM</strong><br><span class="greytext">home 1:39 PM</span></td>
+                 <td class="text-nowrap"><strong>1:06 PM</strong><br><span class="greytext">home 4:24 PM</span></td>
+               <td class="text-nowrap"><strong>3:51 PM</strong><br><span class="greytext">home 7:09 PM</span></td>
+                <td class="text-nowrap"><strong>6:36 PM</strong><br><span class="greytext">home 9:54 PM</span></td>
+                </tr>
+                <tr>
+                  <td>Do Talwar<br><span class="greytext">Clifton Block 5</span></td>
+                  <td class="text-nowrap"><strong>7:40 AM</strong><br><span class="greytext">home 10:50 AM</span></td>
+                 <td class="text-nowrap"><strong>10:25 AM</strong><br><span class="greytext">home 1:35 PM</span></td>
+                 <td class="text-nowrap"><strong>1:10 PM</strong><br><span class="greytext">home 4:20 PM</span></td>
+                  <td class="text-nowrap"><strong>3:55 PM</strong><br><span class="greytext">home 7:05 PM</span></td>
+                  <td class="text-nowrap"><strong>6:40 PM</strong><br><span class="greytext">home 9:50 PM</span></td>
+                </tr>
+                <tr>
+                  <td><strong>SZABIST Campus, 100 Clifton</strong></td>
+                  <td class="text-nowrap yellowtext">in 7:45 AM<br>leaves 10:45 AM</td>
+                  <td class="text-nowrap yellowtext">in 10:30 AM<br>leaves 1:30 PM</td>
+             <td class="text-nowrap yellowtext">in 1:15 PM<br>leaves 4:15 PM</td>
+                  <td class="text-nowrap yellowtext">in 4:00 PM<br>leaves 7:00 PM</td>
+                  <td class="text-nowrap yellowtext">in 6:45 PM<br>leaves 9:45 PM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mb-0"><a class="btn btn-warning bg-gradient rounded-pill" href="pass-request.html">Get a pass on R8 →</a></p>
+        </div>
+</div>
+    </section>
+
+</main>
+
+  <!-- footer -->
+<footer>
+  <div class="container">
+   <p class="mb-1">© 2027 SZABIST Transport · CSCL 1108 Group 8 student project</p>
+  <p class="mb-0">Syed Okasha · Zain Rustama · Syed Razi · Taha Khan</p>
+    </div>
+  </footer>
+
+</body>
+</html>
