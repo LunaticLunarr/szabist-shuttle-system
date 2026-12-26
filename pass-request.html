@@ -1,0 +1,231 @@
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pass Request | SZABIST Shuttle</title>
+    <link rel="icon" href="site/assets/van.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="site/css/style.css">
+</head>
+<body>
+
+  <!-- blue background pic -->
+<img class="position-fixed top-0 start-0 w-100 h-100 z-n1" src="site/assets/background.webp" alt="">
+
+  <!-- navbar same on all pages -->
+ <header>
+    <nav class="navbar navbar-expand bg-gradient rounded-4 shadow">
+      <div class="container flex-wrap">
+        <a class="sitename d-flex align-items-center text-decoration-none" href="index.html">
+          <img id="logo" class="bg-white rounded-3" src="site/assets/szabist-logo.png" alt="SZABIST University">
+          <span id="dot" class="bg-warning rounded-circle"></span>
+       Shuttle
+    </a>
+        <ul class="navbar-nav flex-wrap align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="timing.html">Find my van</a></li>
+          <li class="nav-item"><a class="nav-link" href="fees.html">Fees &amp; Rules</a></li>
+          <li class="nav-item"><a class="btn btn-warning bg-gradient rounded-pill ms-1" href="pass-request.html">Get a pass</a></li>
+        </ul>
+      </div>
+ </nav>
+  </header>
+
+  <main>
+    <!-- heading-->
+    <div class="topheading">
+      <div class="container">
+        <h1>Request your shuttle pass</h1>
+          <p class="greytext mb-0">Not sure which route is yours? <a href="timing.html">Find your van</a> first.</p>
+       </div>
+       </div>
+
+    <section class="pt-0">
+      <div class="container">
+        <div class="row g-5">
+
+          <!-- form starts here -->
+          <div class="col-12 col-lg-7">
+           <div class="card bg-gradient rounded-4 shadow p-4">
+              <form action="pass-request-sent.html">
+                   <div class="row g-3 mb-4">
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="fullname">Full name</label>
+                 <input class="form-control rounded-3" type="text" id="fullname" required>
+               </div>
+                    <div class="col-12 col-md-6">
+                      <label class="form-label" for="studentid">Student ID</label>
+                       <input class="form-control rounded-3" type="text" id="studentid" placeholder="7 digits" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="email">University email</label>
+                    <input class="form-control rounded-3" type="email" id="email" placeholder="ends in @szabist.pk" required>
+          </div>
+           <div class="col-12 col-md-6">
+            <label class="form-label" for="program">Program</label>
+                    <select class="form-select rounded-3" id="program" required>
+                      <option value="">Choose…</option>
+                      <option>BSCS</option>
+                    <option>BSAI</option>
+                  <option>BSSE</option>
+                   <option>BSDS</option>
+                      <option>BBA</option>
+                      <option>BSAF</option>
+                      <option>BSMS</option>
+                    </select>
+                   </div>
+                  <div class="col-12">
+                     <label class="form-label" for="stop">Pickup point</label>
+                     <select class="form-select rounded-3" id="stop" required>
+                       <option value="">Choose your pickup point…</option>
+                      <option>R1 · Safari Park (Sir Syed University)</option>
+              <option>R1 · NIPA Chowrangi (NIPA flyover)</option>
+              <option>R1 · Johar Mor (Near Johar Complex)</option>
+                      <option>R1 · Millennium Mall (Rashid Minhas Road)</option>
+                      <option>R1 · Karsaz (PAF Museum signal)</option>
+                      <option>R1 · Nursery (Shahrah-e-Faisal stop)</option>
+                      <option>R1 · Baloch Colony (Flyover)</option>
+                      <option>R2 · Mausamiyat Chowrangi (KU Sheikh Zayed gate)</option>
+                  <option>R2 · Johar Chowrangi (Main signal)</option>
+                   <option>R2 · Kamran Chowrangi (Near Chase Up)</option>
+                  <option>R2 · Munawar Chowrangi (Block 13)</option>
+                  <option>R2 · Askari IV (Petrol pump)</option>
+                      <option>R2 · FTC Building (Shahrah-e-Faisal)</option>
+                      <option>R2 · Mehran Hotel (Main gate)</option>
+                      <option>R3 · Malir Cantt CP-5 (Checkpost 5)</option>
+                      <option>R3 · Malir Halt (Railway crossing)</option>
+                      <option>R3 · Colony Gate (Shah Faisal Colony)</option>
+                      <option>R3 · Drigh Road (Near station)</option>
+                      <option>R3 · PAF Chapter (Baloch Colony)</option>
+                      <option>R3 · Kala Pul (Darul Sehat side)</option>
+                  <option>R4 · Bahadurabad (Char Minar Chowrangi)</option>
+                   <option>R4 · Dhoraji (Dhoraji Colony)</option>
+                      <option>R4 · Jheel Park (Main gate)</option>
+                      <option>R4 · Tariq Road (Near Dolmen Mall)</option>
+                      <option>R4 · Noorani Kabab House (Sindhi Muslim Society)</option>
+             <option>R4 · Shaheed-e-Millat Road (Khudadad Chowrangi)</option>
+                      <option>R4 · Khalid Bin Walid Road (PECHS Block 2)</option>
+                      <option>R5 · Islamia College (Jail Road)</option>
+                      <option>R5 · Numaish (Quaid's Mazar side)</option>
+                      <option>R5 · Soldier Bazar (Main road)</option>
+                      <option>R5 · Garden (Garden Jamatkhana)</option>
+                      <option>R5 · Lucky Star (Saddar)</option>
+                      <option>R5 · Cantt Station (Main entrance)</option>
+                     <option>R5 · Metropole (Clifton Bridge)</option>
+                    <option>R6 · Sea View (DHA Phase VIII)</option>
+                      <option>R6 · 26th Street (KFC Phase 6)</option>
+                      <option>R6 · Khayaban-e-Ittehad (Near Rahat Bakery)</option>
+                      <option>R6 · Ideal Bakery (DHA Phase II Ext)</option>
+                         <option>R6 · DHA Phase IV (Defence Library)</option>
+                      <option>R6 · Gizri (Gizri Boulevard)</option>
+                        <option>R7 · KDA Chowrangi (Block L)</option>
+                        <option>R7 · Five Star Chowrangi (Near Imtiaz)</option>
+                        <option>R7 · Hyderi (Main market signal)</option>
+                        <option>R7 · Board Office (Matric Board gate)</option>
+                      <option>R7 · Nazimabad No. 4 (Main road)</option>
+                      <option>R7 · Baqai Hospital (Nazimabad No. 3)</option>
+                       <option>R8 · Bath Island (Main road)</option>
+                      <option>R8 · Boat Basin (Food street)</option>
+                      <option>R8 · Schon Circle (Clifton Block 9)</option>
+                      <option>R8 · Abdullah Shah Ghazi (Shrine stop)</option>
+                      <option>R8 · Bilawal Chowrangi (Main signal)</option>
+                <option>R8 · Do Talwar (Clifton Block 5)</option>
+              </select>
+            </div>
+                </div>
+
+                <!-- first class and last class for every day -->
+                <h3>Your week</h3>
+                <p class="greytext">Classes run Monday to Saturday. For each day you come, choose your first class (the van picks you up for it) and your last class (it takes you home after). Leave a day on "No class" if you don't come in.</p>
+                <div class="row g-2 mb-2 align-items-center">
+                  <div class="col-2"><strong>Mon</strong></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>8:00 AM class</option><option>10:45 AM class</option><option>1:30 PM class</option><option>4:15 PM class</option><option>7:00 PM class</option></select></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>ends 10:30 AM</option><option>ends 1:15 PM</option><option>ends 4:00 PM</option><option>ends 6:45 PM</option><option>ends 9:30 PM</option></select></div>
+                </div>
+                <div class="row g-2 mb-2 align-items-center">
+                  <div class="col-2"><strong>Tue</strong></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>8:00 AM class</option><option>10:45 AM class</option><option>1:30 PM class</option><option>4:15 PM class</option><option>7:00 PM class</option></select></div>
+          <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>ends 10:30 AM</option><option>ends 1:15 PM</option><option>ends 4:00 PM</option><option>ends 6:45 PM</option><option>ends 9:30 PM</option></select></div>
+         </div>
+       <div class="row g-2 mb-2 align-items-center">
+                  <div class="col-2"><strong>Wed</strong></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>8:00 AM class</option><option>10:45 AM class</option><option>1:30 PM class</option><option>4:15 PM class</option><option>7:00 PM class</option></select></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>ends 10:30 AM</option><option>ends 1:15 PM</option><option>ends 4:00 PM</option><option>ends 6:45 PM</option><option>ends 9:30 PM</option></select></div>
+                </div>
+                <div class="row g-2 mb-2 align-items-center">
+                  <div class="col-2"><strong>Thu</strong></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>8:00 AM class</option><option>10:45 AM class</option><option>1:30 PM class</option><option>4:15 PM class</option><option>7:00 PM class</option></select></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>ends 10:30 AM</option><option>ends 1:15 PM</option><option>ends 4:00 PM</option><option>ends 6:45 PM</option><option>ends 9:30 PM</option></select></div>
+                </div>
+                <div class="row g-2 mb-2 align-items-center">
+                     <div class="col-2"><strong>Fri</strong></div>
+                    <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>8:00 AM class</option><option>10:45 AM class</option><option>1:30 PM class</option><option>4:15 PM class</option><option>7:00 PM class</option></select></div>
+                  <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>ends 10:30 AM</option><option>ends 1:15 PM</option><option>ends 4:00 PM</option><option>ends 6:45 PM</option><option>ends 9:30 PM</option></select></div>
+                </div>
+                <div class="row g-2 mb-2 align-items-center">
+                  <div class="col-2"><strong>Sat</strong></div>
+                    <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>8:00 AM class</option><option>10:45 AM class</option><option>1:30 PM class</option><option>4:15 PM class</option><option>7:00 PM class</option></select></div>
+                    <div class="col-5"><select class="form-select rounded-3"><option>No class</option><option>ends 10:30 AM</option><option>ends 1:15 PM</option><option>ends 4:00 PM</option><option>ends 6:45 PM</option><option>ends 9:30 PM</option></select></div>
+                  </div>
+                  <!-- radio so only 1 can be picked -->
+                <h3 class="mt-4">Payment</h3>
+                <p class="mb-1">
+                  <input type="radio" class="form-check-input" name="pay" id="monthly" checked>
+                  <label for="monthly">Pay every month</label>
+                </p>
+                <p>
+                  <input type="radio" class="form-check-input" name="pay" id="semester">
+                  <label for="semester">Pay the whole semester (4 months)</label>
+                </p>
+            <p class="greytext">Your monthly fee depends on your route and how many days a week you come. See the <a href="fees.html#fees">fee for your days</a>. The first challan is due by the 10th; after that there is a Rs 500 late fee.</p>
+
+                <p class="d-flex gap-2">
+                  <input type="checkbox" class="form-check-input" id="agree" required>
+                  <label for="agree">I have read the <a href="fees.html#contract">shuttle rules, fees and contract</a> and agree to them.</label>
+                </p>
+               <button class="btn btn-warning bg-gradient rounded-pill btn-lg" type="submit">Submit request →</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- example of how the pass looks -->
+          <aside class="col-12 col-lg-5">
+            <div class="card bg-gradient rounded-4 shadow overflow-hidden">
+              <div id="passtop" class="bg-gradient p-4">
+         <p class="d-flex justify-content-between align-items-center">
+                  <img id="passlogo" class="bg-white rounded-3" src="site/assets/szabist-logo.png" alt="SZABIST University">
+                  <strong class="yellowtext">SAMPLE PASS</strong>
+                 </p>
+                 <h2 class="mb-0">Danish Zaidi</h2>
+                 <p class="yellowtext">2412722 · BSMS</p>
+                <img class="img-fluid" src="site/assets/van-side.webp" alt="White SZABIST shuttle van">
+              </div>
+              <div class="p-4">
+                <p class="d-flex justify-content-between mb-2"><span class="greytext">Route</span> <strong>R8 · Clifton Loop</strong></p>
+                <p class="d-flex justify-content-between mb-2"><span class="greytext">Fee</span> <strong>Rs 14,000/month · 6 days</strong></p>
+                <p class="d-flex justify-content-between mb-2"><span class="greytext">Payment</span> <strong>Monthly · Rs 14,000</strong></p>
+                <p class="d-flex justify-content-between mb-2"><span class="greytext">Van</span> <strong>SZB-801</strong></p>
+                 <p class="d-flex justify-content-between mb-2"><span class="greytext">Pickup point</span> <strong>Bath Island</strong></p>
+                  <p class="d-flex justify-content-between mb-2"><span class="greytext">Pickup, Mon to Sat</span> <strong>7:20 AM</strong></p>
+                <p class="d-flex justify-content-between mb-2"><span class="greytext">Drop-off, Mon to Sat</span> <strong>4:40 PM</strong></p>
+            <p class="semesterbox d-inline-block rounded-pill mt-2 mb-0">● Approved</p>
+          </div>
+        </div>
+      </aside>
+        </div>
+      </div>
+    </section>
+
+</main>
+
+<!-- footer-->
+<footer>
+    <div class="container">
+      <p class="mb-1">© 2027 SZABIST Transport · CSCL 1108 Group 8 student project</p>
+      <p class="mb-0">Syed Okasha · Zain Rustama · Syed Razi · Taha Khan</p>
+    </div>
+  </footer>
+
+</body>
+</html>
