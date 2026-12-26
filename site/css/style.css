@@ -1,0 +1,116 @@
+/*Whole page*/
+body {
+font-family: "DM Sans", Arial, sans-serif;
+  background-color: #0a0f1f;
+ color: #f4f1e8;
+}
+h1, h2, h3, .bignum, .slottime, .sitename {
+ font-family: "Bricolage Grotesque", Arial, sans-serif;
+  font-weight: 800;
+}
+h1{ font-size: 56px; }
+h2{ font-size: 40px; }
+h3 { font-size:20px; }
+.card h2{ font-size: 28px; }
+
+.bignum { font-size:46px; color:#ffc107; }
+.slottime { font-size: 19px; }
+.greytext { color: #a9b2c6; }
+.yellowtext { color:#ffc107; font-weight:700; }
+
+section{ padding: 72px 0; }
+.darkbg { background-color:#0d1326; }
+
+p a, li a, label a{ color: #ffc107; }
+
+.btn { font-weight: 700; padding: 10px 24px; }
+/*Navigation bar*/
+.navbar {
+  background-color: #121a30;
+  border: 1px solid #333c58;
+  margin: 10px 12px 0 12px;
+}
+.sitename { font-size: 20px; color: #f4f1e8; }
+#logo { width: 114px; padding: 4px 10px; }
+#dot { width:12px; height:12px; margin:0 8px 0 16px; }
+
+nav .btn{ padding:8px 18px; }
+nav .nav-link { color:#a9b2c6; margin:0 8px; }
+nav .nav-link:hover { color: #ffc107; }
+nav .navbar-nav .nav-link.active { color: #ffc107; font-weight: 700; }
+
+/*Hero and page headings */
+#topbanner { padding: 60px 0 110px 0; }
+#topbanner h1{ font-size:72px; }
+#van{ width:100%; }
+
+.semesterbox {
+  background-color: #2b2714;
+  color: #ffc107;
+border: 1px solid #6b5617;
+padding: 6px 16px;
+}
+.yellowbox { background-color:#3a3216; color:#ffc107; padding:0 8px; }
+.toptext { font-size: 20px; }
+
+.topheading { padding:56px 0 40px 0; }
+/* cards and tables*/
+.card {
+background-color: #151c32;
+color: #f4f1e8;
+ border: 1px solid #333c58;
+}
+a.card:hover { border: 1px solid #ffc107; }
+
+.smallbox {
+  background-color: #1b2440;
+ border: 1px solid #3d4766;
+font-size:13px;
+font-weight:700;
+padding: 4px 12px;
+}
+a.smallbox { color: #ffc107; }
+a.smallbox:hover { border: 1px solid #ffc107; }
+
+/* diff colour for every route*/
+.rcode{ color:#0a0f1f; padding:2px 10px; }
+.color1 { background-color: #a78bfa; }
+.color2{ background-color:#4fd1c5; }
+.color3 { background-color:#f87171; }
+.color4 { background-color: #60a5fa; }
+.color5 { background-color:#34d399; }
+.color6{ background-color: #f472b6; }
+.color7 { background-color:#fb923c; }
+.color8 { background-color: #a3e635; }
+.table th, .table td { background-color:#151c32; color:#f4f1e8; }
+.table th { color: #a9b2c6; }
+.table .yellowtext{ color:#ffc107; }
+/* form */
+.form-control, .form-select { background-color: #1b2440; border: 1px solid #6c7899; }
+#passtop{ background-color: #1e2a52; }
+#passlogo { width:100px; padding:4px 8px; }
+
+/*Footer*/
+footer { color:#a9b2c6; font-size:14px; padding:32px 0; }
+
+/*Tablets nd phones the van goes under the text */
+@media (max-width: 991px) {
+    #topbanner { padding: 64px 0 45% 0; }
+     #van { width: 200%; }
+}
+@media (max-width:600px){
+    h1 { font-size:38px; }
+h2{ font-size:30px; }
+.bignum { font-size: 27px; }
+.navbar{ margin: 8px 4px 0 4px; }
+nav { font-size:13px; }
+nav .nav-link{ margin: 0; }
+.btn{ padding: 8px 16px; }
+  nav .btn { font-size: 13px; padding: 5px 10px; }
+ #topbanner { padding:40px 0 50% 0; }
+ #topbanner h1 { font-size: 48px; }
+.toptext { font-size: 17px; }
+.topheading{ padding: 32px 0 24px 0; }
+  section{ padding:48px 0; }
+  #fees .table { font-size: 13px; }
+}

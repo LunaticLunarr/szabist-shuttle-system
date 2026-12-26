@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- white HiAce van, side view, facing right: tab icon -->
+  <path d="M5 20 Q5 14 11 14 H44 Q48 14 51 18 L58 30 Q60 33 60 37 V46 Q60 49 57 49 H8 Q5 49 5 46 Z" fill="#F4F6FA" stroke="#0A0F1F" stroke-width="2"/>
+  <path d="M9 19 H43 V30 H9 Z" fill="#1B2436"/>
+  <path d="M46 19 Q48 19 50 22 L55 30 H46 Z" fill="#1B2436"/>
+  <rect x="5" y="34" width="55" height="3" fill="#FFC21A"/>
+  <rect x="5" y="37" width="55" height="2" fill="#1D3A8A"/>
+  <circle cx="17" cy="49" r="6" fill="#0A0F1F"/><circle cx="17" cy="49" r="2.4" fill="#C9CED8"/>
+  <circle cx="48" cy="49" r="6" fill="#0A0F1F"/><circle cx="48" cy="49" r="2.4" fill="#C9CED8"/>
+  <rect x="56" y="38" width="4" height="3" rx="1" fill="#FFC21A"/>
+</svg>
